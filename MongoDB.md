@@ -11,7 +11,6 @@ MongoDB characteristics:
 * Powerful query language 
 * All the power of relational database
 
-https://docs.mongodb.com/manual/administration/install-community/
 As regards its installation of the Community Edition, the various phases will be described below (installation on MacOs System)
 Before starting with the procedure we need some prerequisites as:
 * Install Xcode Command-Line Tools
@@ -33,3 +32,7 @@ _brew services start mongodb-community@4.4_
 2. To stop a mongod running as a macOS service, use the following command as needed:
 _brew services stop mongodb-community@4.4_
 ***
+
+For more details on MongoDB installation see the following link: 
+>https://docs.mongodb.com/manual/administration/install-community/
+
