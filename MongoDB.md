@@ -23,7 +23,7 @@ Before starting with the procedure we need some prerequisites as:
 > _brew tap mongodb/brew_
 * Installing MongoDB 4.4 Community Edition:
 1. Verify that your system meets all the installation prerequisites by running the following command in your macOS Terminal: _brew tap | grep mongodb_
-1. To install MongoDB, run the following command in your macOS Terminal application:_brew install mongodb-community@4.4_
+1. To install MongoDB, run the following command in your macOS Terminal application: _brew install mongodb-community@4.4_
 
 ***
 * Run MongoDB Community Edition
