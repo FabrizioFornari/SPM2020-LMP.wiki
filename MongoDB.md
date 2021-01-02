@@ -21,3 +21,16 @@ Before starting with the procedure we need some prerequisites as:
 * Tap the MongoDB Homebrew Tap:
 > Run the following command in your macOS Terminal:
 > _brew tap mongodb/brew_
+* Installing MongoDB 4.4 Community Edition:
+> 1. Verify that your system meets all the installation prerequisites by running the following command in your macOS Terminal: _brew tap | grep mongodb_
+> 2.To install MongoDB, run the following command in your macOS Terminal application:_brew install mongodb-community@4.4_
+
+
+* Run MongoDB Community Edition
+1. To run MongoDB (i.e. the mongod process) as a macOS service, issue the following:
+_brew services start mongodb-community@4.4_
+
+2. To stop a mongod running as a macOS service, use the following command as needed:
+_brew services stop mongodb-community@4.4_
+
+***
