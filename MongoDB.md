@@ -14,7 +14,8 @@ MongoDB characteristics:
 As regards its installation of the Community Edition, the various phases will be described below (installation on MacOs System)
 Before starting with the procedure we need some prerequisites as:
 * Install Xcode Command-Line Tools
-> Install the Xcode command-line tools by running the following command in your macOS Terminal: `xcode-select --install`
+> Install the Xcode command-line tools by running the following command in your macOS Terminal: 
+`xcode-select --install`
 * Install Homebrew
 > Install brew using the official Home-brew installation instructions: `https://brew.sh/#install`
 * Tap the MongoDB Homebrew Tap:
