@@ -2,9 +2,9 @@ In the project the MongoDb database was used for data storage and management.
 MongoDB is the database that used in this project document database, which means it stores data in JSON-like documents.
 
 MongoDB is:
-* general purpose
-* document-based
-* distributed database 
+* General purpose
+* Document-based
+* Distributed database 
 
 MongoDB characteristics:
 * Rich JSON Documents for describing stored data
