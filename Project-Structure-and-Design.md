@@ -23,3 +23,11 @@ A service is an element that provides data to one or more components. In this pr
 The back-end provides data to the client through the HTTP protocol using the **Representational State Transfer (REST)** software architecture. 
 
 ### Rest Controller
+
+A Rest Controller is an element that defines all the functions associated to each endpoint. Each function accepts a certain HTTP method (GET, POST, PUT...), it executes the defined operations and returns an HTTP response with a status based on the result of the execution (200 OK, 404 NOT FOUND...). 
+
+### Database
+
+The database is in charge of storing all the necessary data of the application. The type of data used by the application is best managed by a NoSQL database, which does not rely on SQL relationships. Specifically, _MongoDB_ is a document-based database 
+### MongoDB Repository
+
