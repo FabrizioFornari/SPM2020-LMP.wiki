@@ -1,1 +1,25 @@
-Project Structure and Design
+# Project Structure and Design
+
+The project follows the client-server paradigm and it is divided in two main parts: the **front-end**, which defines and manages the interaction between the application and the user, and the **back-end**, whose role is to provide and to manage data. 
+
+The diagram below shows the principal actors and components of the project.
+
+![](https://i.ibb.co/JkhFSpg/Untitled-Diagram.png)
+
+## Front-end
+
+The front-end follows the **Single-Page Application** design pattern, which provides a web application that interacts with the user by dynamically rewriting the current web page with new data from the web server, instead of the default method of the browser loading entire new pages. The goal is faster transitions that make the website feel more like a native app.
+
+### Component
+
+A component is an element that manages a single page of the application: it contains the information about the layout of the page (Html), the styling (CSS) and the logic for the interactions of the user (Javascript or Typescript).
+
+### Service
+
+A service is an element that provides data to one or more components. In this project, services are in charge of getting and sending data from/to the back-end. We can think about a service in terms of a _module_: each service provides a certain functionality and a component can use one or more services based on its aim.
+
+## Back-end
+
+The back-end provides data to the client through the HTTP protocol using the **Representational State Transfer (REST)** software architecture. 
+
+### Rest Controller
