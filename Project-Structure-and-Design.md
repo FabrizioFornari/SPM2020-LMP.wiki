@@ -28,6 +28,8 @@ A Rest Controller is an element that defines all the functions associated to eac
 
 ### Database
 
-The database is in charge of storing all the necessary data of the application. The type of data used by the application is best managed by a NoSQL database, which does not rely on SQL relationships. Specifically, _MongoDB_ is a document-based database 
+The database is in charge of storing all the necessary data of the application. The type of data used by the application is best managed by a NoSQL database, which does not rely on SQL relationships. Specifically, _MongoDB_ is a document-based database that permits to store and manage data in an easy way using JSON objects.
+
 ### MongoDB Repository
 
+A Repository is the one that manages a certain collection of documents inside the database. It is the interface between the back-end and the database and it is used by Rest Controllers to perform CRUD operations to the database. It contains all the queries that the back-end can perform in a certain collection.
