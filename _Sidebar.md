@@ -3,5 +3,5 @@
 
 ## Content
 * [MongoDB](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/MongoDB)
-* [Maven] (https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Maven)
+* [Maven](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Maven)
 
