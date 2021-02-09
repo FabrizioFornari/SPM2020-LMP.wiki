@@ -6,7 +6,7 @@
 
 - Jenkins can be installed through native system packages, Docker, or even run standalone by any machine with a Java Runtime Environment (JRE) installed.
 
-Jenkins was used to deploy the application automatically and through it was also possible to carry out the integration test
+Jenkins was used for integration testing and automatic deploy of the application.
 
 For more details on Jenkins installation see the following link: 
 >https://www.jenkins.io
