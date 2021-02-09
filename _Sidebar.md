@@ -1,9 +1,9 @@
 ## Home
 * [Home](https://github.com/FabrizioFornari/SPM2020-LMP/wiki)
+* [Parking System](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Parking-System)
 
 ### Project Structure and Design
 * [Project Structure](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Project-Structure-and-Design)
-* [Parking System](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Parking-System)
 
 ## Backend
 * [SpringBoot](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/SpringBoot)
