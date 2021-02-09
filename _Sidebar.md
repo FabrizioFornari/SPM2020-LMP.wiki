@@ -10,6 +10,7 @@
 * [MongoDB](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/MongoDB)
 * [Angular](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Angular)
 * [Leaflet](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Leaflet)
+* [SockJS](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/SockJS)
 
 ## Testing 
 * [Jenkins](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Jenkins)
