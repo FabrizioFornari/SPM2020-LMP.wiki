@@ -8,6 +8,8 @@
 * [SpringBoot](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/SpringBoot)
 * [Maven](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Maven)
 * [MongoDB](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/MongoDB)
+* [Angular](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Angular)
+* [Leaflet](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Leaflet)
 
 ## Testing 
 * [Jenkins](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Jenkins)
