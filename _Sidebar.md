@@ -15,3 +15,4 @@
 ## Testing 
 * [Jenkins](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Jenkins)
 * [JUnit](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/JUnit)
+* [Selenium](https://github.com/FabrizioFornari/SPM2020-LMP/wiki/Selenium)
