@@ -1,14 +1,14 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Socket-io.svg" alt="sockjs" width="250" height="250" />
 
 _**SockJS**_ is a browser JavaScript library that provides a WebSocket-like object. 
-SockJS gives you a coherent, cross-browser, Javascript API which creates a low latency, full duplex, cross-domain communication channel between the browser and the web server.&nbsp&nbsp
+SockJS gives you a coherent, cross-browser, Javascript API which creates a low latency, full duplex, cross-domain communication channel between the browser and the web server.&nbsp
 
 Under the hood SockJS tries to use _**native WebSockets**_ first. 
-If that fails it can use a variety of browser-specific transport protocols and presents them through WebSocket-like abstractions.&nbsp&nbsp
+If that fails it can use a variety of browser-specific transport protocols and presents them through WebSocket-like abstractions.
 
-SockJS is intended to work for all modern browsers and in environments which don't support the WebSocket protocol -- for example, behind restrictive corporate proxies.&nbsp&nbsp
+SockJS is intended to work for all modern browsers and in environments which don't support the WebSocket protocol -- for example, behind restrictive corporate proxies.
 
-SockJS-client does require a _**server counterpart**_: SockJS-node is a SockJS server for Node.js.&nbsp&nbsp
+SockJS-client does require a _**server counterpart**_: SockJS-node is a SockJS server for Node.js.
 
 _**Philosophy:**_
 * The API should follow HTML5 Websockets API as closely as possible.
