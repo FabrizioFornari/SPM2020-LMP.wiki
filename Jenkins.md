@@ -5,3 +5,5 @@
 
 - Jenkins can be installed through native system packages, Docker, or even run standalone by any machine with a Java Runtime Environment (JRE) installed.
 
+For more details on Jenkins installation see the following link: 
+>https://www.jenkins.io
